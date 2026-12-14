@@ -1,0 +1,91 @@
+{
+  "vision": {
+    "observation": {
+      "source": "vision",
+      "label": "person_in_zone",
+      "score": 0.8656915426254272,
+      "detail": "person foot point inside ROI"
+    },
+    "seconds": 0.7884371239999837
+  },
+  "audio": {
+    "transcript": "A person is standing inside the mark zone.",
+    "seconds": 0.7548812859999998,
+    "reference": "A person is standing inside the marked zone."
+  },
+  "text_model_load_s": 0.9304515569999694,
+  "language_classification": {
+    "audio": {
+      "source": "audio",
+      "label": "spill",
+      "score": null,
+      "detail": "A person is standing inside the mark zone."
+    },
+    "text": {
+      "source": "text",
+      "label": "spill",
+      "score": null,
+      "detail": "A person is standing inside the marked zone."
+    },
+    "audio_scores": {
+      "A": 19.631677627563477,
+      "B": 19.380258560180664,
+      "C": 19.8012752532959,
+      "D": 19.499523162841797,
+      "E": 19.081756591796875
+    },
+    "text_scores": {
+      "A": 19.781923294067383,
+      "B": 19.706485748291016,
+      "C": 20.134286880493164,
+      "D": 19.713937759399414,
+      "E": 19.397489547729492
+    },
+    "seconds": 0.36898393000001306
+  },
+  "workflow": {
+    "record": {
+      "id": "6f3b87e4-c1de-4ff3-967d-3f201b446b1d",
+      "time": "2026-12-14T08:47:50.720016+00:00",
+      "observations": [
+        {
+          "source": "vision",
+          "label": "person_in_zone",
+          "score": 0.8656915426254272,
+          "detail": "person foot point inside ROI"
+        },
+        {
+          "source": "audio",
+          "label": "spill",
+          "score": null,
+          "detail": "A person is standing inside the mark zone."
+        },
+        {
+          "source": "text",
+          "label": "spill",
+          "score": null,
+          "detail": "A person is standing inside the marked zone."
+        }
+      ],
+      "status": "review",
+      "labels": [
+        "person_in_zone",
+        "spill"
+      ],
+      "reason": "incomplete, uncertain or conflicting evidence",
+      "proposal": {
+        "action": "inspect_zone",
+        "evidence": [
+          0,
+          1,
+          2
+        ],
+        "summary": "Model-selected review action; verify observations."
+      },
+      "validation": "valid",
+      "state": "awaiting_review",
+      "fingerprint": "7f467ef83a776e9f4437216ca3821c781134ae49bd8d636322835b60405efc5d"
+    },
+    "milliseconds": 245.32753500000126
+  }
+}

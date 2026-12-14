@@ -1,0 +1,40 @@
+test_approve (__main__.SafetyTests.test_approve) ... ok
+test_bad_confidence (__main__.SafetyTests.test_bad_confidence) ... ok
+test_bad_index (__main__.SafetyTests.test_bad_index) ... ok
+test_bad_label (__main__.SafetyTests.test_bad_label) ... ok
+test_blank_summary (__main__.SafetyTests.test_blank_summary) ... ok
+test_blocked_approval (__main__.SafetyTests.test_blocked_approval) ... ok
+test_boolean_index (__main__.SafetyTests.test_boolean_index) ... ok
+test_closure_when_uncertain (__main__.SafetyTests.test_closure_when_uncertain) ... ok
+test_duplicate_index (__main__.SafetyTests.test_duplicate_index) ... ok
+test_extra_key (__main__.SafetyTests.test_extra_key) ... ok
+test_failure (__main__.SafetyTests.test_failure) ... ok
+test_long_summary (__main__.SafetyTests.test_long_summary) ... ok
+test_missing_schema (__main__.SafetyTests.test_missing_schema) ... ok
+test_reject (__main__.SafetyTests.test_reject) ... ok
+test_replay (__main__.SafetyTests.test_replay) ... ok
+test_role (__main__.SafetyTests.test_role) ... ok
+test_stale (__main__.SafetyTests.test_stale) ... ok
+test_tamper (__main__.SafetyTests.test_tamper) ... ok
+test_unknown_action (__main__.SafetyTests.test_unknown_action) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.003s
+
+OK
+{
+  "cases": 24,
+  "correct": 24,
+  "baseline_correct": 8,
+  "counts": {
+    "priority": 6,
+    "review": 16,
+    "routine": 2
+  },
+  "baseline_review_misses": 16,
+  "latency_median_ms": 0.023465500021302432,
+  "latency_p95_ms": 0.0730459999545019,
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0
+}

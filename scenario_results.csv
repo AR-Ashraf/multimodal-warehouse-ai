@@ -1,0 +1,25 @@
+case,expected,actual,baseline,validation,ms
+person corroborated,priority,priority,priority,valid,0.15988400002697745
+obstruction corroborated,priority,priority,priority,valid,0.06871599998703459
+spill corroborated,priority,priority,priority,valid,0.0721970000086003
+speech only disagrees with clear,review,review,priority,valid,0.041105000036623096
+vision contradicts speech,review,review,priority,valid,0.03546700003198566
+weak camera,review,review,priority,valid,0.03173599998262944
+exact threshold,priority,priority,priority,valid,0.02965899994933352
+all clear,routine,routine,routine,valid,0.058763999959410285
+vision offline,review,review,priority,valid,0.030358999993040925
+audio offline,review,review,priority,valid,0.029272999995555438
+text offline,review,review,priority,valid,0.0279939999927592
+only vision,review,review,priority,valid,0.023233999968397256
+two reports agree,priority,priority,priority,valid,0.025341999958072847
+two clear,routine,routine,routine,valid,0.0235230000384945
+only clear,review,review,routine,valid,0.021932000038304977
+all unknown,review,review,routine,valid,0.12795400004961266
+missing everything,review,review,routine,evidence,0.046965000024101755
+mixed hazards,review,review,priority,valid,0.03521100001080413
+different reports,review,review,priority,valid,0.023209000005408598
+vision low score against negatives,review,review,routine,valid,0.06297099997709665
+weak camera plus unavailable audio,review,review,priority,valid,0.033916000006684044
+clear text versus unknown audio,review,review,routine,valid,0.026760999958241882
+clear camera disagrees with text,review,review,priority,valid,0.026423000008435338
+two positive sources,priority,priority,priority,valid,0.054396999985328875

@@ -1,0 +1,5 @@
+# Install torch CPU / torchvision separately before installing this list.
+ultralytics==8.3.40
+faster-whisper==1.2.1
+transformers==4.48.3
+sentencepiece

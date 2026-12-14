@@ -1,0 +1,44 @@
+FIXTURE MODE (not model inference): person corroborated
+{
+  "id": "93c03edd-6ac0-43de-a480-822ae7d6f658",
+  "time": "2026-12-14T08:40:19.626232+00:00",
+  "observations": [
+    {
+      "source": "vision",
+      "label": "person_in_zone",
+      "score": 0.9,
+      "detail": ""
+    },
+    {
+      "source": "audio",
+      "label": "person_in_zone",
+      "score": null,
+      "detail": ""
+    },
+    {
+      "source": "text",
+      "label": "person_in_zone",
+      "score": null,
+      "detail": ""
+    }
+  ],
+  "status": "priority",
+  "labels": [
+    "person_in_zone"
+  ],
+  "reason": "consistent or uncontradicted positive evidence",
+  "proposal": {
+    "action": "request_closure",
+    "evidence": [
+      0,
+      1,
+      2
+    ],
+    "summary": "Review available evidence; verify on site."
+  },
+  "validation": "valid",
+  "state": "awaiting_review",
+  "fingerprint": "1863536115ff754525846eb4dbdff4aa8bc83328afb98496ad9e5d4fab730ce2"
+}
+Pipeline time: 0.163 ms (excludes live perception/classification)
+Review outcome: True approved_record_only

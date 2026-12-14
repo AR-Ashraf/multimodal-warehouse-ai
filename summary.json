@@ -1,0 +1,16 @@
+{
+  "cases": 24,
+  "correct": 24,
+  "baseline_correct": 8,
+  "counts": {
+    "priority": 6,
+    "review": 16,
+    "routine": 2
+  },
+  "baseline_review_misses": 16,
+  "latency_median_ms": 0.023465500021302432,
+  "latency_p95_ms": 0.0730459999545019,
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0
+}
